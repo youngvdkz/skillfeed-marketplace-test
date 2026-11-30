@@ -1,7 +1,9 @@
 {
   "name": "skillfeed-test",
   "description": "Experimental catalog used to test one-command installation of open agent skills.",
-  "owner": { "name": "skillfeed-test" },
+  "owner": {
+    "name": "skillfeed-test"
+  },
   "plugins": [
     {
       "name": "webapp-testing",
@@ -25,6 +27,18 @@
         "url": "https://github.com/supabase/agent-skills.git",
         "path": "skills/supabase-postgres-best-practices",
         "sha": "c9be0e931b7930f7d02126d04774d904c381e7d7"
+      }
+    },
+    {
+      "name": "superpowers-systematic-debugging",
+      "description": "Root-cause-first debugging workflow. Source: obra/superpowers, MIT.",
+      "license": "MIT",
+      "repository": "https://github.com/obra/superpowers",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/obra/superpowers.git",
+        "path": "skills/systematic-debugging",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7"
       }
     }
   ]
