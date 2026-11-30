@@ -6,18 +6,6 @@
   },
   "plugins": [
     {
-      "name": "webapp-testing",
-      "description": "Test local web applications with Playwright. Source: anthropics/skills, Apache-2.0.",
-      "license": "Apache-2.0",
-      "repository": "https://github.com/anthropics/skills",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/anthropics/skills.git",
-        "path": "skills/webapp-testing",
-        "sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
-      }
-    },
-    {
       "name": "supabase-postgres-best-practices",
       "description": "Postgres best practices. Source: supabase/agent-skills, MIT.",
       "license": "MIT",
@@ -26,7 +14,7 @@
         "source": "git-subdir",
         "url": "https://github.com/supabase/agent-skills.git",
         "path": "skills/supabase-postgres-best-practices",
-        "sha": "c9be0e931b7930f7d02126d04774d904c381e7d7"
+        "sha": "1bf0c4c3a900b4e0b72a6fcd169d626de6a923c1"
       }
     },
     {
